@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">TestApp</string>
+
+    <string name="title">Калькулятор чаевых</string>
+    <string name="bill_hint">Сумма счёта</string>
+    <string name="percent_hint">Процент чаевых (0–100)</string>
+    <string name="calculate">Рассчитать</string>
+    <string name="reset">Сбросить</string>
+    <string name="tip_format">Чаевые: %1$s</string>
+    <string name="total_format">Итого: %1$s</string>
+
+    <string name="error_empty_bill">Введите сумму счёта</string>
+    <string name="error_invalid_bill">Сумма должна быть положительным числом</string>
+    <string name="error_empty_percent">Введите процент чаевых</string>
+    <string name="error_invalid_percent">Процент — целое число от 0 до 100</string>
+</resources>
