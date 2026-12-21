@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/demo.gif" width="230" alt="Демонстрация работы приложения">
+  <img src="docs/demo.webm" width="230" alt="Демонстрация работы приложения">
 </p>
 
 ## Содержание
