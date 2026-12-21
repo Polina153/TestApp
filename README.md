@@ -78,7 +78,7 @@
 1. Склонируйте репозиторий:
 
    ```bash
-   git clone https://github.com/<your-name>/TipCalc.git
+   git clone https://github.com/Polina153/TipCalc.git
    ```
 
 2. Откройте папку проекта в Android Studio: **File → Open**.
